@@ -1,0 +1,214 @@
+/* ================= SECTION ================= */
+#achievements {
+  padding: 100px 24px;
+  background: #f8fafc;
+}
+
+.achievements-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+.achievements-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.achievements-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.achievements-header p {
+  color: #64748b;
+  max-width: 520px;
+  margin: 0 auto;
+  font-size: 16px;
+}
+
+/* ================= ACHIEVEMENTS ================= */
+/* ================= ACHIEVEMENTS GRID ================= */
+#achievements .achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/* ================= ACHIEVEMENT CARD ================= */
+#achievements .achievement-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 28px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(28, 58, 94, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#achievements .achievement-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px rgba(28, 58, 94, 0.15);
+}
+
+/* ================= ICON ================= */
+#achievements .achievement-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: #eef2f7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+#achievements .achievement-card:hover .achievement-icon {
+  background: #1c3a5e;
+  color: #f8fafc;
+}
+
+/* ================= TEXT ================= */
+#achievements .achievement-title {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+#achievements .achievement-subtitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+#achievements .achievement-description {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  #achievements .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  #achievements .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ================= LEADERSHIP ================= */
+.leadership-section {
+  margin-bottom: 80px;
+}
+
+.leadership-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 24px;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.leadership-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(28, 58, 94, 0.1);
+}
+
+.leadership-card svg {
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.leadership-card .role {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.leadership-card .org {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* ================= SPORTS ================= */
+.sports-highlight {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #1c3a5e, #2d4a6e);
+  color: #f8fafc;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.sports-text h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.sports-text p {
+  max-width: 480px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.sports-stats {
+  display: flex;
+  gap: 24px;
+}
+
+.sports-stats div {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 16px 24px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+}
+
+.sports-stats strong {
+  font-size: 26px;
+  display: block;
+}
+
+.sports-stats span {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .achievement-item {
+    flex-direction: column;
+  }
+
+  .sports-highlight {
+    padding: 32px;
+  }
+}

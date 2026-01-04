@@ -1,0 +1,101 @@
+/* ================= CONTACT SECTION ================= */
+#contact {
+  padding: 100px 24px;
+  background: #ffffff;
+}
+
+.contact-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+.contact-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.contact-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.contact-header p {
+  font-size: 16px;
+  color: #64748b;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ================= GRID ================= */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/* ================= CARD ================= */
+.contact-card {
+  background: #f8fafc;
+  padding: 40px 24px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(28, 58, 94, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px rgba(28, 58, 94, 0.15);
+}
+
+/* ================= ICON ================= */
+.contact-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  background: #eef2f7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1c3a5e;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.contact-card:hover .contact-icon {
+  background: #1c3a5e;
+  color: #ffffff;
+}
+
+/* ================= TEXT ================= */
+.contact-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.contact-card p {
+  font-size: 14px;
+  color: #64748b;
+  word-break: break-word;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
